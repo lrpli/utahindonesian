@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Contact Utah Indonesian Community by email and view official mailing details."
+    />
+    <title>UTAH INDONESIAN COMMUNITY | Contact</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+      <div class="container nav-row">
+        <a href="index.html" class="brand">
+          <img src="assets/logo.svg" alt="UTAH INDONESIAN COMMUNITY logo" />
+          <span>UTAH INDONESIAN COMMUNITY</span>
+        </a>
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html">Organization Info</a>
+          <a class="active" href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="section">
+      <div class="container grid-2">
+        <article class="panel">
+          <h2>Contact Us</h2>
+          <p>You can reach UTAH INDONESIAN COMMUNITY through the official email and mailing address below.</p>
+          <dl class="kv">
+            <dt>Email</dt>
+            <dd><a href="mailto:info@cswc.us">info@cswc.us</a></dd>
+            <dt>Mailing Address</dt>
+            <dd>
+              6617 Serviceberry Drive Unit 105<br />
+              Park City, UT 84098<br />
+              United States
+            </dd>
+            <dt>Principal Officer</dt>
+            <dd>Nicolas Djuana</dd>
+          </dl>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="mailto:info@cswc.us">Send Email</a>
+            <button class="btn btn-secondary" type="button" id="copy-email">Copy Email</button>
+          </div>
+          <p class="inline-note" id="copy-result" aria-live="polite"></p>
+        </article>
+
+        <article class="panel">
+          <h2>Quick Contact Form</h2>
+          <form id="contact-form" novalidate>
+            <label class="form-field">
+              <span>Full Name</span>
+              <input type="text" name="name" required autocomplete="name" />
+            </label>
+            <label class="form-field">
+              <span>Email</span>
+              <input type="email" name="email" required autocomplete="email" />
+            </label>
+            <label class="form-field">
+              <span>Subject</span>
+              <input type="text" name="subject" required />
+            </label>
+            <label class="form-field">
+              <span>Message</span>
+              <textarea name="message" rows="5" required></textarea>
+            </label>
+            <div class="hero-actions">
+              <button class="btn btn-primary" type="submit">Open Email Draft</button>
+              <a class="btn btn-secondary" href="about.html">View Organization Info</a>
+            </div>
+            <p class="inline-note" id="form-status" aria-live="polite"></p>
+          </form>
+        </article>
+
+        <article class="panel image-panel">
+          <img src="assets/contact-illustration.svg" alt="Contact and communication illustration" />
+        </article>
+
+        <article class="panel">
+          <h2>Mailing Location</h2>
+          <p>
+            6617 Serviceberry Drive Unit 105, Park City, UT 84098, United States
+          </p>
+          <a
+            class="btn btn-secondary"
+            href="https://www.google.com/maps/search/?api=1&query=6617+Serviceberry+Drive+Unit+105+Park+City+UT+84098"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Open in Google Maps
+          </a>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <small>© <span id="year"></span> UTAH INDONESIAN COMMUNITY. All rights reserved.</small>
+        <small>
+          EIN: 99-3515487 · Email: <a href="mailto:info@cswc.us">info@cswc.us</a>
+        </small>
+      </div>
+    </footer>
+    <script src="main.js"></script>
+  </body>
+</html>
